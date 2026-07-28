@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #050606;
+  --color-bg-secondary: #0D100D;
+  --color-card: #151814;
+  --color-card-elevated: #1D211B;
+  --color-border: #363A2E;
+  --color-text: #F7F3E8;
+  --color-text-secondary: #A8A18D;
+  --color-gold: #F2C744;
+  --color-gold-light: #FFE052;
+  --color-gold-hover: #D7A923;
+  --color-gold-text: #11120E;
+  --color-olive: #91A94A;
+  --color-olive-dark: #39451F;
+  --color-danger: #E04449;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-display);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Seigaiha pattern - aplicar SOMENTE em header e card "Recebido" */
+.grafismo-seigaiha {
+  position: absolute;
+  bottom: -40px;
+  right: -30px;
+  width: 220px;
+  height: 220px;
+  pointer-events: none;
+  z-index: 0;
+  background-image: url('/seigaiha.svg');
+  background-repeat: no-repeat;
+  background-size: 220px;
+  opacity: 0.05;
+}
+
+/* Bottom nav safe area */
+.pb-nav {
+  padding-bottom: 72px;
+}
+
+/* Focus ring dourado */
+*:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+/* Transitions */
+button, a, input {
+  transition: all 200ms ease;
+}
+
+/* Scrollbar dark */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--color-bg-secondary); }
+::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 4px; }
